@@ -16,7 +16,7 @@
       "id": "poezd_pack",
       "name": "Мафия в поезде",
       "description": "Сборка для игры в режим  The Harpy Express",
-      "active": true,
+      "active": false,
       "version": "1.0.0",
       "minecraft_version": "1.21.1",
       "loader": "fabric",
