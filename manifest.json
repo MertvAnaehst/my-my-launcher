@@ -5,11 +5,11 @@
       "name": "Create",
       "description": "Сборка с модом Create",
       "active": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minecraft_version": "1.21.1",
       "loader": "neoforge",
       "loader_version": "21.1.268",
-      "download_url": "https://github.com/MertvAnaehst/my-my-launcher/releases/download/v1.0/Create_1.0.0.zip",
+      "download_url": "https://github.com/MertvAnaehst/my-my-launcher/releases/download/v1.0.1/Create_1.0.1.zip",
       "managed_folders": ["mods", "config", "defaultconfigs", "tacz"]
     }
   ]
